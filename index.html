@@ -115,40 +115,44 @@ h2{font-size:calc(var(--font-scale)*clamp(25px,3vw,34px));letter-spacing:-1px;ma
 .maps-link{color:var(--green-dark);font-weight:800;font-size:calc(var(--font-scale)*12px)}
 .empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted);background:var(--surface);border-radius:18px}
 
-/* Forum */
-.forum{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
-.forum-intro{background:var(--green-dark);color:#fff;border-radius:24px;padding:28px;position:sticky;top:100px}
-.forum-intro .kicker{color:var(--yellow)}
-.forum-intro h2{font-size:calc(var(--font-scale)*29px)}
-.forum-intro p{color:rgba(255,255,255,.8);font-size:calc(var(--font-scale)*13px);line-height:1.8}
-.forum-stats{display:flex;gap:25px;margin-top:22px}
-.forum-stats strong{display:block;font-size:calc(var(--font-scale)*22px)}
-.forum-stats small{color:rgba(255,255,255,.7)}
-.forum-content{display:grid;gap:14px}
-.ask-box,.thread{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px}
-.ask-box h3{margin:0 0 12px;font-size:calc(var(--font-scale)*17px)}
-.field{width:100%;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--text);padding:12px 13px;outline:none;margin-bottom:9px}
-textarea.field{min-height:85px;resize:vertical}
-.thread-top{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.user{display:flex;gap:10px;align-items:center;font-size:calc(var(--font-scale)*12px);font-weight:800}
-.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--green-soft);color:var(--green-dark)}
-.thread time{font-size:calc(var(--font-scale)*10px);color:var(--muted)}
-.thread h3{font-size:calc(var(--font-scale)*16px);margin:13px 0 7px}
-.thread p{font-size:calc(var(--font-scale)*13px);color:var(--muted);line-height:1.7;margin:0 0 12px}
-.thread-tools{display:flex;gap:6px;margin:10px 0 2px}
-.thread-tools button,.comment-tools button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:8px;padding:6px 9px;font-size:calc(var(--font-scale)*10px)}
-.thread-tools button:hover,.comment-tools button:hover{color:var(--green-dark);border-color:var(--green)}
-.delete-thread:hover,.delete-comment:hover{color:var(--danger)!important;border-color:var(--danger)!important}
-.comment-list{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;display:grid;gap:9px}
-.comment{font-size:calc(var(--font-scale)*12px);color:var(--muted);line-height:1.6;background:var(--surface-2);padding:9px 11px;border-radius:10px}
-.comment strong{color:var(--text)}
-.comment-row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.comment-text{min-width:0;flex:1}
-.comment-tools{display:flex;gap:5px;flex-shrink:0}
-.comment-tools button{padding:4px 7px;border-radius:7px}
-.comment-form{display:flex;gap:7px;margin-top:10px}
-.comment-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--text)}
-.comment-form button{border:0;background:var(--green-dark);color:#fff;border-radius:10px;padding:0 13px}
+/* Saran & masukan */
+.saran-wrap{max-width:760px}
+.saran-card{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 5px 20px rgba(0,0,0,.025);transition:.2s;color:inherit}
+.saran-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--green)}
+.saran-card:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.saran-icon{width:76px;height:76px;border-radius:22px;background:var(--green-soft);display:grid;place-items:center;font-size:calc(var(--font-scale)*36px)}
+.saran-card h3{font-size:calc(var(--font-scale)*24px);letter-spacing:-.5px;margin:0 0 9px}
+.saran-card p{font-size:calc(var(--font-scale)*14px);color:var(--muted);line-height:1.75;margin:0 0 16px}
+.saran-list{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.saran-list li{background:var(--surface-2);color:var(--green-dark);border-radius:999px;padding:7px 12px;font-size:calc(var(--font-scale)*12px);font-weight:700}
+.saran-cta{display:inline-block;background:var(--green-dark);color:#fff;border-radius:12px;padding:11px 17px;font-weight:750;font-size:calc(var(--font-scale)*13px)}
+
+/* Halaman Tentang */
+.about{padding:64px 0 72px}
+.about-intro{max-width:760px}
+.about-intro h2{font-size:calc(var(--font-scale)*clamp(30px,4vw,44px));letter-spacing:-1.2px;line-height:1.12;margin:14px 0 0}
+.about-lead{font-size:calc(var(--font-scale)*clamp(16px,1.6vw,19px));color:var(--muted);line-height:1.8;margin:20px 0 0}
+.about-block{margin-top:80px}
+.about-block-head{max-width:640px;margin-bottom:28px}
+.about-block-head h2{font-size:calc(var(--font-scale)*clamp(26px,3vw,34px));letter-spacing:-1px;line-height:1.15;margin:10px 0 0}
+.about-block-head p{font-size:calc(var(--font-scale)*15px);color:var(--muted);line-height:1.75;margin:12px 0 0}
+.about-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.about-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--shadow);transition:border-color .2s,transform .2s}
+.about-card:hover{border-color:var(--green);transform:translateY(-3px)}
+.about-icon{width:60px;height:60px;border-radius:18px;background:var(--green-soft);display:grid;place-items:center;font-size:calc(var(--font-scale)*28px);margin-bottom:22px}
+.about-card h3{font-size:calc(var(--font-scale)*20px);letter-spacing:-.4px;margin:0 0 10px}
+.about-card h3:after{content:"";display:block;width:34px;height:3px;border-radius:3px;background:var(--yellow);margin-top:12px}
+.about-card p{font-size:calc(var(--font-scale)*15px);color:var(--muted);line-height:1.7;margin:0}
+.about-closing{margin-top:80px;background:var(--green-soft);border-radius:28px;padding:44px 40px;border-left:5px solid var(--yellow)}
+.about-closing h2{font-size:calc(var(--font-scale)*clamp(24px,3vw,32px));letter-spacing:-.8px;line-height:1.2;margin:0}
+.about-closing p{font-size:calc(var(--font-scale)*16px);color:var(--text);line-height:1.8;margin:16px 0 0;max-width:680px}
+@media(max-width:600px){
+ .about{padding:44px 0 52px}
+ .about-block{margin-top:56px}
+ .about-cards{grid-template-columns:1fr;gap:16px}
+ .about-card{padding:24px}
+ .about-closing{margin-top:56px;padding:30px 24px}
+}
 
 /* Footer */
 .footer{background:var(--surface);border-top:1px solid var(--line);padding:35px 0;margin-top:25px}
@@ -161,8 +165,6 @@ textarea.field{min-height:85px;resize:vertical}
  .hero-art{max-width:600px;width:100%;margin:auto}
  .category-grid{grid-template-columns:repeat(3,1fr)}
  .business-grid{grid-template-columns:repeat(2,1fr)}
- .forum{grid-template-columns:1fr}
- .forum-intro{position:static}
 }
 @media(max-width:600px){
  .container{width:min(100% - 28px,1160px)}
@@ -182,10 +184,7 @@ textarea.field{min-height:85px;resize:vertical}
  .section{padding:36px 0}
  .category-grid{grid-template-columns:repeat(2,1fr)}
  .business-grid{grid-template-columns:1fr}
- .comment-row{flex-direction:column}
- .comment-tools{align-self:flex-end}
- .forum-intro{padding:22px}
- .ask-box,.thread{padding:15px}
+ .saran-card{grid-template-columns:1fr;padding:22px}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
@@ -200,7 +199,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
    <a data-page="beranda" class="active">Beranda</a>
    <a data-page="kategori">Kategori</a>
    <a data-page="jelajahi">Jelajahi</a>
-   <a data-page="forum">Forum Warga</a>
+   <a data-page="saran">Saran &amp; Masukan</a>
    <a data-page="tentang">Tentang</a>
   </nav>
   <div class="nav-actions">
@@ -262,39 +261,59 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
   </div></section>
  </div>
 
- <!-- FORUM -->
- <div class="page-panel" id="page-forum">
-  <section class="section"><div class="container forum">
-   <aside class="forum-intro">
-    <div class="kicker">Suara warga</div>
-    <h2>Butuh apa di Jombang?</h2>
-    <p>Tempat bertanya, berbagi rekomendasi, dan mencari informasi. Tulis kebutuhanmu, mungkin warga lain punya jawaban yang kamu cari.</p>
-    <div class="forum-stats"><div><strong id="threadCount">3</strong><small>Diskusi</small></div><div><strong>∞</strong><small>Ide lokal</small></div></div>
-   </aside>
-   <div class="forum-content">
-    <div class="ask-box">
-     <h3>Mulai diskusi baru</h3>
-     <input class="field" id="askName" placeholder="Nama / nama panggilan">
-     <input class="field" id="askTitle" placeholder="Contoh: Ada rekomendasi cafe buat nugas?">
-     <textarea class="field" id="askBody" placeholder="Ceritakan apa yang kamu butuhkan atau sedang kamu cari..."></textarea>
-     <button class="primary" id="postQuestion">Kirim pertanyaan</button>
+ <!-- SARAN & MASUKAN -->
+ <div class="page-panel" id="page-saran">
+  <section class="section"><div class="container saran-wrap">
+   <div class="section-head"><div><div class="kicker">Suara warga</div><h2>Saran &amp; Masukan</h2><p class="sub">Bantu JombangKita berkembang. Kirimkan kritik, saran, rekomendasi tempat, atau koreksi informasi.</p></div></div>
+   <!-- Ganti GANTI_DENGAN_ID_FORM_ANDA dengan link Google Form Anda -->
+   <a class="saran-card" href="https://docs.google.com/forms/d/e/GANTI_DENGAN_ID_FORM_ANDA/viewform" target="_blank" rel="noopener noreferrer">
+    <div class="saran-icon" aria-hidden="true">💬</div>
+    <div>
+     <h3>Kritik &amp; Saran</h3>
+     <p>Punya ide untuk pengembangan JombangKita? Ceritakan pengalamanmu, usulkan tempat baru, atau beri tahu kami jika ada informasi usaha yang perlu diperbaiki.</p>
+     <ul class="saran-list"><li>Kritik</li><li>Saran</li><li>Rekomendasi tempat</li><li>Koreksi informasi</li></ul>
+     <span class="saran-cta">Isi Google Form ↗</span>
     </div>
-    <div id="threads"></div>
-   </div>
+   </a>
+   <p class="disclaimer">Masukanmu dikirim langsung melalui Google Form dan tidak ditampilkan di situs ini.</p>
   </div></section>
  </div>
 
- <!-- TENTANG -->
+  <!-- TENTANG -->
  <div class="page-panel" id="page-tentang">
-  <section class="section"><div class="container">
-   <div class="kicker">Tentang platform</div>
-   <h2>Mengenal JombangKita</h2>
-   <p class="sub" style="max-width:760px">JombangKita adalah direktori digital yang membantu warga menemukan usaha, tempat makan, tempat nongkrong, hiburan, dan kebutuhan lokal di Kabupaten Jombang. Setiap tempat bisa langsung dibuka di Google Maps, dan jaraknya dari posisimu ditampilkan jika kamu mengizinkan akses lokasi. Platform ini juga menyediakan ruang diskusi agar warga bisa saling bertanya dan berbagi informasi.</p>
-   <div class="category-grid" style="margin-top:25px">
-    <div class="category"><span class="cat-icon">📍</span><b>Jelajah lokal</b><small>Temukan tempat di Jombang.</small></div>
-    <div class="category"><span class="cat-icon">🗺️</span><b>Buka di Maps</b><small>Satu klik menuju lokasinya.</small></div>
-    <div class="category"><span class="cat-icon">💬</span><b>Forum warga</b><small>Saling berbagi rekomendasi.</small></div>
+  <section class="about"><div class="container">
+
+   <div class="about-intro">
+    <span class="eyebrow">✦ Tentang JombangKita</span>
+    <h2>Apa itu JombangKita?</h2>
+    <p class="about-lead">JombangKita merupakan platform digital yang hadir untuk memperkenalkan dan menghubungkan masyarakat dengan berbagai potensi lokal Jombang.</p>
    </div>
+
+   <div class="about-block">
+    <div class="about-block-head">
+     <div class="kicker">Alasan kami hadir</div>
+     <h2>Mengapa JombangKita?</h2>
+     <p>Mendukung kemudahan akses informasi dan memperluas pengenalan potensi daerah.</p>
+    </div>
+    <div class="about-cards">
+     <article class="about-card">
+      <div class="about-icon" aria-hidden="true">🏪</div>
+      <h3>UMKM Lokal</h3>
+      <p>Kenali usaha lokal.</p>
+     </article>
+     <article class="about-card">
+      <div class="about-icon" aria-hidden="true">🍜</div>
+      <h3>Kuliner</h3>
+      <p>Jelajahi kuliner lokal.</p>
+     </article>
+    </div>
+   </div>
+
+   <div class="about-closing">
+    <h2>Dikembangkan dengan Semangat Lokal</h2>
+    <p>JombangKita dikembangkan sebagai bentuk pemanfaatan teknologi digital untuk memperkenalkan potensi daerah.</p>
+   </div>
+
   </div></section>
  </div>
 </main>
@@ -616,79 +635,11 @@ document.getElementById("searchBtn").onclick=()=>{
 document.getElementById("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("searchBtn").click()});
 document.getElementById("sortSelect").onchange=e=>{sortMode=e.target.value;currentPage=1;renderBusinesses()};
 
-/* ===== Forum warga (disimpan di browser pengguna) ===== */
-const seed=[
- {name:"Nadia",title:"Ada rekomendasi cafe yang nyaman buat nugas?",body:"Butuh tempat yang nyaman untuk buka laptop beberapa jam, ada Wi-Fi dan colokan. Area Jombang kota lebih disukai.",comments:[["Raka","Coba cek beberapa coffee shop di direktori. Sebaiknya tanyakan dulu ketersediaan Wi-Fi dan colokan ke tempatnya."]]},
- {name:"Fajar",title:"Cari toko laptop yang bisa bantu upgrade SSD",body:"Laptop saya masih pakai SSD kecil. Ada rekomendasi toko komputer yang bisa konsultasi dan pasang SSD?",comments:[["Dina","Raharja Computer ada di daftar. Coba hubungi dulu untuk memastikan stok dan layanan upgrade."]]},
- {name:"Ayu",title:"Di mana beli perlengkapan newborn yang cukup lengkap?",body:"Sedang mencari perlengkapan bayi baru lahir seperti baju, popok, bedong, dan perlengkapan mandi. Ada saran toko?",comments:[["Mila","Bisa mulai cek kategori Perlengkapan Bayi, lalu bandingkan stok dan harga langsung ke toko."]]}
-];
-let threads=JSON.parse(localStorage.getItem("jk-threads")||"null")||seed;
-const saveThreads=()=>localStorage.setItem("jk-threads",JSON.stringify(threads));
-
-function renderThreads(){
- document.getElementById("threadCount").textContent=threads.length;
- document.getElementById("threads").innerHTML=threads.map((t,i)=>`
-  <article class="thread">
-   <div class="thread-top"><div class="user"><span class="avatar">${escapeHTML((t.name||"W").charAt(0).toUpperCase())}</span>${escapeHTML(t.name)}</div><time>Diskusi warga</time></div>
-   <h3>${escapeHTML(t.title)}</h3>
-   <p>${escapeHTML(t.body)}</p>
-   <div class="thread-tools"><button onclick="editThread(${i})">Edit diskusi</button><button class="delete-thread" onclick="deleteThread(${i})">Hapus diskusi</button></div>
-   <div class="comment-list">${t.comments.map((c,j)=>{
-     const author=Array.isArray(c)?c[0]:c.name, message=Array.isArray(c)?c[1]:c.text;
-     return `<div class="comment"><div class="comment-row"><div class="comment-text"><strong>${escapeHTML(author)}:</strong> ${escapeHTML(message)}</div>
-      <div class="comment-tools"><button onclick="editComment(${i},${j})">Edit</button><button class="delete-comment" onclick="deleteComment(${i},${j})">Hapus</button></div></div></div>`;
-    }).join("")}</div>
-   <div class="comment-form"><input id="comment-${i}" placeholder="Tulis komentar atau rekomendasi..."><button onclick="addComment(${i})">Kirim</button></div>
-  </article>`).join("");
-}
-document.getElementById("postQuestion").onclick=()=>{
- const name=document.getElementById("askName").value.trim(),
-       title=document.getElementById("askTitle").value.trim(),
-       body=document.getElementById("askBody").value.trim();
- if(!name||!title||!body){alert("Isi nama, judul, dan pertanyaan dulu, ya.");return}
- threads.unshift({name,title,body,comments:[]});
- saveThreads();renderThreads();
- document.getElementById("askTitle").value="";document.getElementById("askBody").value="";
-};
-function addComment(i){
- const input=document.getElementById("comment-"+i),value=input.value.trim();
- if(!value)return;
- const name=document.getElementById("askName").value.trim()||"Warga Jombang";
- threads[i].comments.push([name,value]);saveThreads();renderThreads();
-}
-function editThread(i){
- const t=threads[i];if(!t)return;
- let title=prompt("Ubah judul diskusi:",t.title);if(title===null)return;title=title.trim();
- if(!title){alert("Judul diskusi tidak boleh kosong.");return}
- let body=prompt("Ubah isi diskusi:",t.body);if(body===null)return;body=body.trim();
- if(!body){alert("Isi diskusi tidak boleh kosong.");return}
- t.title=title;t.body=body;saveThreads();renderThreads();
-}
-function deleteThread(i){
- if(!threads[i])return;
- if(!confirm("Yakin ingin menghapus diskusi ini beserta semua komentarnya?"))return;
- threads.splice(i,1);saveThreads();renderThreads();
-}
-function editComment(ti,ci){
- const c=threads[ti]?.comments[ci];if(!c)return;
- const old=Array.isArray(c)?c[1]:c.text;
- let updated=prompt("Ubah isi komentar:",old);if(updated===null)return;updated=updated.trim();
- if(!updated){alert("Komentar tidak boleh kosong.");return}
- if(Array.isArray(c))c[1]=updated;else c.text=updated;
- saveThreads();renderThreads();
-}
-function deleteComment(ti,ci){
- if(!threads[ti]?.comments[ci])return;
- if(!confirm("Yakin ingin menghapus komentar ini?"))return;
- threads[ti].comments.splice(ci,1);saveThreads();renderThreads();
-}
-Object.assign(window,{addComment,editThread,deleteThread,editComment,deleteComment});
 
 /* ===== Mulai ===== */
 renderCategories();
 renderFilters();
 renderBusinesses();
-renderThreads();
 requestLocation();
 runGeocoding();
 </script>
